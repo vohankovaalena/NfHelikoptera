@@ -93,8 +93,20 @@ node scripts/capture-reference.mjs reference
 3. Každý push do `main` spustí `.github/workflows/deploy.yml`: nainstaluje závislosti, pustí testy,
    sestaví web se správnou cestou (`PATH_PREFIX`, `SITE_URL`) a nasadí ho.
 
-Web na vlastní doméně: v **Settings → Pages → Custom domain** zadejte doménu. Workflow si adresu
-převezme automaticky.
+### Vlastní doména nfhelikoptera.cz
+
+- V **Settings → Pages → Custom domain** je nastavené `nfhelikoptera.cz`.
+- Proměnná repozitáře `SITE_URL` (**Settings → Secrets and variables → Actions → Variables**) je
+  `https://nfhelikoptera.cz`. Build z ní skládá canonical a odkazy na obrázky pro sdílení.
+- DNS u Webglobe:
+
+  | Typ   | Název | Hodnota |
+  | ----- | ----- | ------- |
+  | A     | @     | 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 |
+  | AAAA  | @     | 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153 |
+  | CNAME | www   | vohankovaalena.github.io. |
+
+  Záznamy MX a SPF (TXT) pro e-mail u Webglobe zůstávají beze změny.
 
 ## Rozdíly oproti Wixu
 
