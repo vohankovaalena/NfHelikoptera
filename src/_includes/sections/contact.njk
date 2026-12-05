@@ -1,0 +1,13 @@
+{% from "partials/ui.njk" import socialLinks %}
+{% set contact = home.contact %}
+<section class="contact" id="{{ contact.id }}" aria-labelledby="{{ contact.id }}-title">
+  <div class="contact__panel on-color">
+    <h2 class="contact__title" id="{{ contact.id }}-title">{{ contact.heading | safe }}</h2>
+    <p class="contact__lead">{{ contact.lead }}</p>
+    <p><a class="contact__email" href="{{ site.contact.emailHref }}">{{ site.contact.email }}</a></p>
+    {{ socialLinks(site.social, "contact") }}
+  </div>
+  <div class="contact__media">
+    {% image contact.image.src, contact.image.alt, "(min-width: 64em) 60vw, 100vw", { widths: [480, 860, 1280, 1720] } %}
+  </div>
+</section>

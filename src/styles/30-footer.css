@@ -1,0 +1,34 @@
+/* Patička */
+.site-footer { font-size: var(--fs-small); line-height: 1.7; }
+
+.site-footer__inner {
+  display: grid;
+  gap: var(--space-l);
+  padding-block: var(--space-l);
+}
+
+.site-footer__heading {
+  font-size: 1.25rem;
+  color: var(--color-heading);
+  margin-bottom: var(--space-s);
+}
+
+.site-footer__contact strong { font-weight: var(--weight-heavy); }
+.site-footer__contact a { text-decoration: none; }
+.site-footer__contact a:hover { text-decoration: underline; }
+
+.site-footer__bottom {
+  padding-block: var(--space-m);
+  background: var(--color-navy);
+  color: var(--color-white);
+  font-size: var(--fs-xsmall);
+}
+
+@media (min-width: 48em) {
+  .site-footer__inner { grid-template-columns: minmax(0, 20rem) minmax(0, 20rem); justify-content: space-between; }
+}
+
+@media (min-width: 64em) {
+  .site-footer__inner { grid-template-columns: 20rem 1fr; column-gap: 15.5rem; padding-block: 5.25rem 3.5rem; }
+  .site-footer__bottom { padding-block: 0.85rem; }
+}

@@ -1,0 +1,7 @@
+<section class="hero" aria-labelledby="hero-title">
+  {% image home.hero.image.src, home.hero.image.alt, "100vw", { widths: [480, 800, 1200, 1600, 1920], loading: "eager", fetchpriority: "high", class: "hero__image" } %}
+  <div class="hero__content">
+    <h1 class="hero__title" id="hero-title">{{ home.hero.title }}</h1>
+    <p class="hero__tagline">{{ home.hero.tagline }}</p>
+  </div>
+</section>

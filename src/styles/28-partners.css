@@ -1,0 +1,19 @@
+/* Partneři fondu */
+.partners {
+  padding-block: var(--space-xl);
+  background: var(--color-pink);
+  color: var(--color-white);
+}
+
+.partners__inner { display: grid; justify-items: center; text-align: center; }
+
+.partners__text {
+  max-width: 38.25rem;
+  margin-block: var(--space-m) var(--space-l);
+  line-height: 1.8;
+}
+
+@media (min-width: 64em) {
+  .partners { padding-block: 4.5rem 3.25rem; }
+  .partners__text { margin-block: 2.5rem 2.75rem; }
+}

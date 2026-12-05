@@ -1,0 +1,12 @@
+<nav class="tiles" aria-label="Rozcestník">
+  <ul class="tiles__list">
+    {%- for tile in home.tiles %}
+    <li class="tiles__item">
+      <a class="tile on-color tile--{{ tile.tone }}" href="{{ tile.href }}">
+        <span class="tile__title">{{ tile.title }}</span>
+        <span class="tile__subtitle">{{ tile.subtitle }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</nav>

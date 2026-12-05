@@ -1,0 +1,28 @@
+/* Tlačítko-odkaz. Varianty barev: --pink, --navy. Velikosti: --md, --lg. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.5rem;
+  padding: 0.75rem 2rem;
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 400;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color var(--transition);
+}
+
+.button--md { font-size: 1.125rem; }
+
+.button--lg {
+  min-height: 4.75rem;
+  padding-inline: clamp(1.25rem, 0.5rem + 3vw, 3.25rem);
+  font-size: clamp(1.125rem, 0.95rem + 1vw, 1.5625rem);
+  letter-spacing: clamp(0.04em, 0.02em + 0.3vw, 0.1em);
+}
+
+.button--pink { background: var(--color-pink); }
+.button--pink:hover { background: var(--color-pink-dark); }
+.button--navy { background: var(--color-navy); letter-spacing: 0.1em; font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); }
+.button--navy:hover { background: var(--color-navy-dark); }

@@ -1,0 +1,28 @@
+{#- Znovupoužitelné UI prvky. Import: {% from "partials/ui.njk" import button, socialLinks, icon %} -#}
+
+{% macro icon(id, className = "icon") -%}
+<svg class="{{ className }}" aria-hidden="true" focusable="false"><use href="#icon-{{ id }}"></use></svg>
+{%- endmacro %}
+
+{#- Externí odkazy otevírá v novém okně a řekne to i čtečce obrazovky. -#}
+{% macro linkAttrs(href) -%}
+href="{{ href }}"{% if href.startsWith("http") %} target="_blank" rel="noopener noreferrer"{% endif %}
+{%- endmacro %}
+
+{% macro newWindowNote(href) -%}
+{% if href.startsWith("http") %}<span class="visually-hidden"> (otevře se v novém okně)</span>{% endif %}
+{%- endmacro %}
+
+{#- variant: pink | navy; size: md | lg -#}
+{% macro button(cta, variant = "pink", size = "md") -%}
+<a class="button button--{{ variant }} button--{{ size }}" {{ linkAttrs(cta.href) }}>{{ cta.label }}{{ newWindowNote(cta.href) }}</a>
+{%- endmacro %}
+
+{#- modifier: bar | founder | footer | contact -#}
+{% macro socialLinks(items, modifier, label = "Sociální sítě") -%}
+<ul class="social social--{{ modifier }}" aria-label="{{ label }}">
+  {%- for item in items %}
+  <li><a class="social__link" {{ linkAttrs(item.href) }}>{{ icon(item.id, "social__icon") }}<span class="visually-hidden">{{ item.label }}{{ newWindowNote(item.href) }}</span></a></li>
+  {%- endfor %}
+</ul>
+{%- endmacro %}

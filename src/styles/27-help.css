@@ -1,0 +1,58 @@
+/* Jak pomoci: tři úrovně podpory */
+.help { position: relative; overflow: hidden; padding-top: var(--space-l); }
+
+.help__decoration { display: none; }
+
+.help__tiers {
+  display: grid;
+  gap: var(--space-l);
+  max-width: 62rem;
+  margin: var(--space-l) auto 0;
+}
+
+.tier { display: grid; justify-items: center; text-align: center; }
+
+.tier__image {
+  width: 7.5625rem;
+  height: 7.5625rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.tier__title {
+  margin-top: var(--space-m);
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--color-heading);
+}
+
+.tier__text {
+  margin-top: var(--space-m);
+  max-width: 22rem;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.help__cta { display: flex; justify-content: center; margin-top: var(--space-l); }
+
+@media (min-width: 48em) {
+  .help__tiers { grid-template-columns: repeat(3, 1fr); gap: 3.5rem; }
+}
+
+@media (min-width: 64em) {
+  .help { padding-block: 3.5rem 2.25rem; }
+
+  .help__decoration {
+    display: block;
+    position: absolute;
+    top: 10.5rem;
+    left: calc(50% + 31.5rem);
+    width: 31.25rem;
+    pointer-events: none;
+  }
+
+  .help__tiers { margin-top: 4rem; }
+  .tier__title { margin-top: 2rem; }
+  .tier__text { margin-top: 2.25rem; }
+  .help__cta { margin-top: 2.75rem; }
+}

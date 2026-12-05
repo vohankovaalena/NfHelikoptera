@@ -1,0 +1,42 @@
+{
+  "_comment": "Hodnoty naměřené na původním webu https://vohankova.wixsite.com/nadace-1 (desktop 1440 px, prosinec 2026). Slouží jako reference věrnosti kopie.",
+  "viewport": { "width": 1440, "height": 900 },
+  "sections": [
+    { "name": "hlavička", "selector": "[data-header]", "height": 86, "background": "rgb(255, 255, 255)" },
+    { "name": "úvodní fotka", "selector": ".hero", "height": 942 },
+    { "name": "dlaždice", "selector": ".tiles", "height": 152 },
+    { "name": "O nás", "selector": ".about", "height": 984 },
+    { "name": "citát", "selector": ".quote-band", "height": 171, "background": "rgb(33, 62, 140)" },
+    { "name": "zakladatelé", "selector": ".founders", "height": 1955 },
+    { "name": "kniha", "selector": ".book", "height": 372, "background": "rgb(33, 62, 140)" },
+    { "name": "jak pomoci", "selector": ".help", "height": 964 },
+    { "name": "partneři", "selector": ".partners", "height": 435, "background": "rgb(200, 72, 105)" },
+    { "name": "zapojit se", "selector": ".contact", "height": 598 },
+    { "name": "patička", "selector": ".site-footer", "height": 365 }
+  ],
+  "colors": [
+    { "name": "dlaždice O nás", "selector": ".tile--pink", "background": "rgb(200, 72, 105)" },
+    { "name": "dlaždice Zakladatelé", "selector": ".tile--blue", "background": "rgb(42, 112, 222)" },
+    { "name": "dlaždice Jak pomoci", "selector": ".tile--navy", "background": "rgb(33, 62, 140)" },
+    { "name": "panel O nás", "selector": ".about__panel", "background": "rgb(200, 72, 105)" },
+    { "name": "panel kontaktu", "selector": ".contact__panel", "background": "rgb(33, 62, 140)" },
+    { "name": "tlačítko Koupit knihu", "selector": ".book .button", "background": "rgb(200, 72, 105)" },
+    { "name": "tlačítko Stát se partnerem", "selector": ".partners .button", "background": "rgb(33, 62, 140)" },
+    { "name": "spodní lišta patičky", "selector": ".site-footer__bottom", "background": "rgb(33, 62, 140)" }
+  ],
+  "typography": [
+    { "name": "hlavní nadpis", "selector": ".hero__title", "fontSize": 63, "family": "Poppins" },
+    { "name": "podtitul", "selector": ".hero__tagline", "fontSize": 60, "family": "Poppins", "italic": true },
+    { "name": "nadpis dlaždice", "selector": ".tile__title", "fontSize": 40, "family": "Poppins" },
+    { "name": "nadpis v O nás", "selector": ".about-item__title", "fontSize": 40, "family": "Poppins" },
+    { "name": "text v O nás", "selector": ".about-item__text", "fontSize": 20, "family": "Nunito Sans" },
+    { "name": "citát", "selector": ".quote-band__text", "fontSize": 34, "family": "Nunito Sans", "italic": true },
+    { "name": "jméno zakladatele", "selector": ".founder__name", "fontSize": 56, "family": "Poppins" },
+    { "name": "role zakladatele", "selector": ".founder__role", "fontSize": 26, "family": "Nunito Sans", "italic": true },
+    { "name": "text zakladatele", "selector": ".founder__bio p", "fontSize": 18, "family": "Nunito Sans" },
+    { "name": "nadpis sekce", "selector": ".help .section-title", "fontSize": 56, "family": "Poppins" },
+    { "name": "název úrovně", "selector": ".tier__title", "fontSize": 20, "family": "Poppins" },
+    { "name": "text úrovně", "selector": ".tier__text", "fontSize": 16, "family": "Nunito Sans" },
+    { "name": "nadpis kontaktu", "selector": ".contact__title", "fontSize": 60, "family": "Poppins" }
+  ]
+}

@@ -1,0 +1,17 @@
+{% from "partials/ui.njk" import socialLinks %}
+<footer class="site-footer" id="kontakt">
+  <div class="site-footer__inner container">
+    <div class="site-footer__about">
+      <h2 class="site-footer__heading">{{ home.footer.heading }}</h2>
+      <p>{{ home.footer.text }}</p>
+    </div>
+    <div class="site-footer__contact">
+      <p><strong>Email</strong>: <a href="{{ site.contact.emailHref }}">{{ site.contact.email }}</a></p>
+      <p><strong>Telefon: <a href="{{ site.contact.phoneHref }}">{{ site.contact.phone }}</a></strong></p>
+      {{ socialLinks(site.social, "footer") }}
+    </div>
+  </div>
+  <div class="site-footer__bottom">
+    <p class="container">© {{ site.copyrightYear }} Nadační fond Tomáše Součka. Vytvořila <a href="{{ site.author.href }}" target="_blank" rel="noopener">{{ site.author.name }}</a>.</p>
+  </div>
+</footer>

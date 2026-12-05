@@ -1,0 +1,10 @@
+{% from "partials/ui.njk" import button %}
+<section class="book on-color" aria-label="Kniha SUK">
+  <div class="book__layout container">
+    <p class="book__text" data-reveal>{{ home.book.text }}</p>
+    <div class="book__aside" data-reveal>
+      {% image home.book.image.src, home.book.image.alt, "182px", { widths: [182, 315], class: "book__cover" } %}
+      {{ button(home.book.cta, "pink", "md") }}
+    </div>
+  </div>
+</section>

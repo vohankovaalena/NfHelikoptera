@@ -1,0 +1,27 @@
+{% from "partials/ui.njk" import socialLinks %}
+{% set founders = home.founders %}
+<section class="founders" id="{{ founders.id }}" aria-labelledby="{{ founders.id }}-title">
+  <h2 class="visually-hidden" id="{{ founders.id }}-title">{{ founders.heading }}</h2>
+  {%- for person in founders.people %}
+  <article class="founder{% if loop.index is even %} founder--reversed{% endif %} section">
+    <div class="founder__layout container">
+      <div class="founder__text" data-reveal>
+        <h3 class="founder__name">{{ person.name }}</h3>
+        <p class="founder__role">{{ person.role }}</p>
+        <p class="founder__intro">{{ person.intro }}</p>
+        {%- if person.social.length %}
+        {{ socialLinks(person.social, "founder", "Sociální sítě – " + person.name) }}
+        {%- endif %}
+        <div class="founder__bio">
+          {%- for paragraph in person.bio %}
+          <p>{{ paragraph | safe }}</p>
+          {%- endfor %}
+        </div>
+      </div>
+      <div class="founder__media" data-reveal>
+        {% image person.image.src, person.image.alt, "(min-width: 64em) 430px, 100vw", { widths: [430, 720, 860, 1200], class: "founder__image" } %}
+      </div>
+    </div>
+  </article>
+  {%- endfor %}
+</section>

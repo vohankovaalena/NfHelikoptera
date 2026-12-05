@@ -1,0 +1,29 @@
+/* Pruh s knihou */
+.book {
+  padding-block: var(--space-l);
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+.book__layout {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-m);
+  text-align: center;
+}
+
+.book__text {
+  max-width: 42rem;
+  font-size: var(--fs-quote);
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.book__aside { display: grid; justify-items: center; gap: 0.75rem; }
+.book__cover { width: 11.375rem; }
+.book__aside .button { width: 11.375rem; }
+
+@media (min-width: 64em) {
+  .book { padding-block: 0.95rem 1.2rem; }
+  .book__layout { grid-template-columns: minmax(0, 41.625rem) auto; justify-content: center; align-items: center; column-gap: 2.8rem; }
+}

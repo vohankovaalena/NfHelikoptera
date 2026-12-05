@@ -1,0 +1,8 @@
+{% from "partials/ui.njk" import button %}
+<section class="partners on-color" aria-labelledby="partneri-title">
+  <div class="partners__inner container" data-reveal>
+    <h2 class="section-title section-title--inverse" id="partneri-title">{{ home.partners.heading }}</h2>
+    <p class="partners__text">{{ home.partners.text }}</p>
+    {{ button(home.partners.cta, "navy", "md") }}
+  </div>
+</section>

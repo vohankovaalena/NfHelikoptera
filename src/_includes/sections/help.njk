@@ -1,0 +1,20 @@
+{% from "partials/ui.njk" import button %}
+{% set help = home.help %}
+<section class="help section" id="{{ help.id }}" aria-labelledby="{{ help.id }}-title">
+  <div class="help__decoration" aria-hidden="true">
+    {% image help.decoration.src, "", "500px", { widths: [250, 500] } %}
+  </div>
+  <div class="container">
+    <h2 class="section-title" id="{{ help.id }}-title">{{ help.heading }}</h2>
+    <ul class="help__tiers">
+      {%- for tier in help.tiers %}
+      <li class="tier" data-reveal>
+        {% image tier.image.src, tier.image.alt, "121px", { widths: [121, 242, 363], class: "tier__image" } %}
+        <h3 class="tier__title">{{ tier.title }}</h3>
+        <p class="tier__text">{{ tier.text }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+    <div class="help__cta">{{ button(help.cta, "pink", "lg") }}</div>
+  </div>
+</section>

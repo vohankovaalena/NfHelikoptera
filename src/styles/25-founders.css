@@ -1,0 +1,63 @@
+/* Zakladatelé: text + fotka, druhý řádek zrcadlově */
+.founder__layout { display: grid; gap: var(--space-l); padding-inline: 0; }
+.founder__text { padding-inline: var(--container-pad); }
+
+.founder__name {
+  font-size: var(--fs-display);
+  color: var(--color-heading);
+  text-align: center;
+}
+
+.founder__role {
+  margin-top: 0.25rem;
+  font-size: var(--fs-lead);
+  font-style: italic;
+  color: var(--color-heading);
+  text-align: center;
+}
+
+.founder__intro {
+  margin-top: var(--space-s);
+  font-style: italic;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.founder .social--founder { justify-content: center; }
+
+.founder__bio {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: var(--space-m);
+  line-height: 1.4;
+}
+
+.founder__media { aspect-ratio: 1; background: var(--color-grey); }
+.founder__media picture { height: 100%; }
+.founder__image { width: 100%; height: 100%; object-fit: cover; }
+
+@media (min-width: 64em) {
+  .founder { padding-block: 3.75rem 0; }
+  .founder:last-child { padding-bottom: 3.75rem; }
+
+  .founder__layout {
+    grid-template-columns: 1fr minmax(0, 26.625rem);
+    gap: 0;
+    padding-inline: var(--container-pad);
+    min-height: 53.625rem;
+  }
+
+  .founder--reversed .founder__layout { grid-template-columns: minmax(0, 26.625rem) 1fr; }
+  .founder--reversed .founder__media { order: -1; }
+
+  .founder__text { padding: 2.5rem 2rem 2.5rem clamp(2rem, 11.5vw, 10.3rem); }
+  .founder__text > * { max-width: 34.25rem; }
+  .founder__name,
+  .founder__role,
+  .founder__intro { text-align: left; }
+  .founder__role { margin-left: 0.25rem; }
+  .founder__intro { max-width: 30rem; }
+  .founder .social--founder { justify-content: flex-start; }
+
+  .founder__media { aspect-ratio: auto; }
+}
