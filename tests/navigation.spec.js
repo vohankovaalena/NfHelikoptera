@@ -87,3 +87,13 @@ test.describe("mobil", () => {
     expect(overflow).toBeLessThanOrEqual(0);
   });
 });
+
+test("menu nepřekrývá logo ani na užším desktopu", async ({ page, isMobile }) => {
+  test.skip(isMobile, "jen desktop");
+  for (const width of [1024, 1100, 1280, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 900 });
+    const logo = await page.locator(".site-header__logo").boundingBox();
+    const nav = await page.locator(".site-nav__list").boundingBox();
+    expect(nav.x, `šířka ${width} px`).toBeGreaterThanOrEqual(logo.x + logo.width);
+  }
+});
